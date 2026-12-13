@@ -1,18 +1,15 @@
-.. OAMM_CAS_ADS_26_M4 documentation master file, created by
-   sphinx-quickstart on Sun Dec 13 18:29:48 2026.
-   You can adapt this file completely to your liking, but it should at least
-   contain the root `toctree` directive.
+
 
 OAMM_CAS_ADS_26_M4 documentation
 ================================
 
-Add your content using ``reStructuredText`` syntax. See the
-`reStructuredText <https://www.sphinx-doc.org/en/master/usage/restructuredtext/index.html>`_
-documentation for details.
-
+Documentation of the MCP tutorial code, created for the Module 4
+assessment of the CAS in Advanced Data Science (University of Bern).
 
 .. toctree::
-   :maxdepth: 2
+   :maxdepth: 3
    :caption: Contents:
 
+   overview
+   tutorial
    api
