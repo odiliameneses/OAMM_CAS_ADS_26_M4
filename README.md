@@ -39,5 +39,10 @@ It was used as course material. My own contribution is the repository structure,
 - `csv_eda` tools in `mcp_tutorial/mcp_server.py`
   (`csv_eda` returns a quick exploratory data analysis of a CSV file)
 
+## Use of AI tools
+I used Claude (Anthropic) as an assistant while setting up this
+repository.  I carried out all steps myself and reviewed and edited
+all content.
+
 ## Author
 Odilia Meneses, CAS ADS 2026
