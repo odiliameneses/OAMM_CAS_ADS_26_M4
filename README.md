@@ -9,7 +9,7 @@ This repository demonstrates the Module 4 skills:
 - documenting a project with README files (following the CodeRefinery documentation guidelines)
 - generating code documentation with **Sphinx** and publishing it as a website
 
-Documentation: https://odiliameneses.github.io/https-github.com-dsl-unibe-ch-mcp-tutorial/index.html
+Documentation: https://odiliameneses.github.io/OAMM_CAS_ADS_26_M4/
 
 
 ## Note on content (deviation from the assignment)
