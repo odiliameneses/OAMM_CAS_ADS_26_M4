@@ -33,5 +33,9 @@ The code in `mcp_tutorial/` comes from the MCP tutorial by the Data Science Lab,
 https://github.com/dsl-unibe-ch/mcp-tutorial
 It was used as course material. My own contribution is the repository structure, the READMEs and the Sphinx documentation.
 
+## My additions to the tutorial code
+- `csv_eda` tools in `mcp_tutorial/mcp_server.py`
+  (`csv_eda` returns a quick exploratory data analysis of a CSV file)
+
 ## Author
 Odilia Meneses, CAS ADS 2026

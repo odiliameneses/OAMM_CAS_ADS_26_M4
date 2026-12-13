@@ -9,7 +9,8 @@ What is "OpenAI-compatible"?
 OpenAI published a REST API specification for chat completions. Many services
 implement the exact same HTTP endpoints and request/response formats, which
 means you can point the official openai Python library at them just by changing
-the base_url parameter. Examples:
+the base_url parameter. Examples::
+
   - Real OpenAI (api.openai.com)
   - GPUStack (a self-hosted GPU cluster manager with an OpenAI-compatible API)
   - LiteLLM, Ollama's OpenAI mode, vLLM, LocalAI, ...
@@ -101,7 +102,8 @@ def convert_mcp_tools_to_openai(mcp_tools) -> List[Dict[str, Any]]:
     """
     Convert the list of MCP Tool objects into the format the OpenAI API expects.
 
-    OpenAI expects tools to look like this:
+    OpenAI expects tools to look like this::
+
       {
         "type": "function",
         "function": {
@@ -111,7 +113,8 @@ def convert_mcp_tools_to_openai(mcp_tools) -> List[Dict[str, Any]]:
         }
       }
 
-    MCP Tool objects (mcp 2.x) expose:
+    MCP Tool objects (mcp 2.x) expose::
+
       tool.name         - string
       tool.description  - string
       tool.input_schema - dict following JSON Schema (type, properties, required)
@@ -188,7 +191,8 @@ async def chat_loop(session: ClientSession, openai_tools: List[Dict[str, Any]]) 
 
             # Step 3: Check whether the model wants to call tools.
             if assistant_message.tool_calls:
-                print(f"[Client] Model requested {len(assistant_message.tool_calls)} tool call(s).")
+                print(
+                    f"[Client] Model requested {len(assistant_message.tool_calls)} tool call(s).")
 
                 # Append the assistant turn (including the tool_calls field)
                 # to the history BEFORE adding tool results.  The model needs
@@ -206,7 +210,8 @@ async def chat_loop(session: ClientSession, openai_tools: List[Dict[str, Any]]) 
                     except json.JSONDecodeError:
                         tool_args = {}
 
-                    print(f"  [Tool Execution] Calling '{tool_name}' with args: {tool_args}")
+                    print(
+                        f"  [Tool Execution] Calling '{tool_name}' with args: {tool_args}")
 
                     try:
                         # Call the MCP server tool.  The session handles the
@@ -339,7 +344,8 @@ async def main() -> None:
             # Convert MCP tool definitions to OpenAI's expected format.
             openai_tools = convert_mcp_tools_to_openai(mcp_tools)
 
-            print(f"[Client] Connected! Available tools: {[t.name for t in mcp_tools]}")
+            print(
+                f"[Client] Connected! Available tools: {[t.name for t in mcp_tools]}")
 
             # Hand off to the interactive chat loop.
             await chat_loop(session, openai_tools)

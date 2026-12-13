@@ -1,0 +1,19 @@
+[project]
+name = "oamm-cas-ads-26-m4"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "mcp==2.3.0",
+    "ollama==0.6.3",
+    "openai==3.55.1",
+    "pandas>=3.1.2",
+    "python-dotenv>=1.2.4",
+    "sphinx>=9.2.0",
+]
+
+[dependency-groups]
+dev = [
+    "furo>=2025.12.19",
+    "myst-parser>=5.2.0",
+    "sphinx>=9.2.0",
+]
