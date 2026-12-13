@@ -1,4 +1,5 @@
 # OAMM_CAS_ADS_26_M4
+[![Build and deploy docs](https://github.com/odiliameneses/https-github.com-dsl-unibe-ch-mcp-tutorial/actions/workflows/docs.yml/badge.svg)](https://github.com/odiliameneses/https-github.com-dsl-unibe-ch-mcp-tutorial/actions/workflows/docs.yml)
 
 Repository for the **Module 4 assessment** of the CAS in Advanced Data Science (2026).
 
@@ -8,7 +9,8 @@ This repository demonstrates the Module 4 skills:
 - documenting a project with README files (following the CodeRefinery documentation guidelines)
 - generating code documentation with **Sphinx** and publishing it as a website
 
-Documentation: [LINK TO GITHUB PAGES SITE, added later]
+Documentation: https://odiliameneses.github.io/https-github.com-dsl-unibe-ch-mcp-tutorial/index.html
+
 
 ## Note on content (deviation from the assignment)
 The assignment asks for one folder per CAS module containing my own work, plus a folder for the final project.
