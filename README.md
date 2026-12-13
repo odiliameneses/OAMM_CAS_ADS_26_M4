@@ -1,2 +1,37 @@
-# https-github.com-dsl-unibe-ch-mcp-tutorial
-Assessment of Module 4 - CAS ADS 26 Unibern
+# OAMM_CAS_ADS_26_M4
+
+Repository for the **Module 4 assessment** of the CAS in Advanced Data Science (2026).
+
+## Purpose
+This repository demonstrates the Module 4 skills:
+- creating and structuring a GitHub repository
+- documenting a project with README files (following the CodeRefinery documentation guidelines)
+- generating code documentation with **Sphinx** and publishing it as a website
+
+Documentation: [LINK TO GITHUB PAGES SITE, added later]
+
+## Note on content (deviation from the assignment)
+The assignment asks for one folder per CAS module containing my own work, plus a folder for the final project.
+I have **not** published my work from earlier modules, because I haven't yet received confirmation that the data used there can be made public.
+
+To still show every required skill, this repository documents the **MCP (Model Context Protocol) tutorial code** from the course instead.
+The documentation workflow (READMEs, Sphinx, publishing) is the same one I would apply to my module work once publication is approved.
+
+## Repository structure
+| Path | Content |
+|---|---|
+| `mcp_tutorial/` | MCP server and two clients, with their own README |
+| `docs/` | Sphinx sources for the documentation website |
+| `.github/workflows/` | Automatic build and deployment of the docs |
+
+## Quick start
+See [mcp_tutorial/README.md](mcp_tutorial/README.md).
+
+## Credits
+
+The code in `mcp_tutorial/` comes from the MCP tutorial by the Data Science Lab, University of Bern:
+https://github.com/dsl-unibe-ch/mcp-tutorial
+It was used as course material. My own contribution is the repository structure, the READMEs and the Sphinx documentation.
+
+## Author
+Odilia Meneses, CAS ADS 2026
